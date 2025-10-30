@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sd\\Desktop\\task\\inventory2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\master.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:master.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\master.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:master.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\product.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:product.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\product.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:product.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\models\\inventorycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:models\\inventorycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|c:\\users\\sd\\desktop\\task\\inventory2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8D90FA21-A90D-4154-97C4-FB45A862ED02}|inventory2.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-30T08:27:04.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\Product.xaml.cs",
+              "RelativeDocumentMoniker": "Product.xaml.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\Product.xaml.cs",
+              "RelativeToolTip": "Product.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwB0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T11:02:12.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Master.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\Master.xaml.cs",
+              "RelativeDocumentMoniker": "Master.xaml.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\Master.xaml.cs*",
+              "RelativeToolTip": "Master.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:25:56.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Master.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\Master.xaml",
+              "RelativeDocumentMoniker": "Master.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\Master.xaml",
+              "RelativeToolTip": "Master.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T10:14:01.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\Product.xaml",
+              "RelativeDocumentMoniker": "Product.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\Product.xaml",
+              "RelativeToolTip": "Product.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T10:13:12.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\models\\Supplier.cs",
+              "RelativeDocumentMoniker": "models\\Supplier.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\models\\Supplier.cs",
+              "RelativeToolTip": "models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:12:25.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\models\\Product.cs",
+              "RelativeDocumentMoniker": "models\\Product.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\models\\Product.cs",
+              "RelativeToolTip": "models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:12:02.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\models\\User.cs",
+              "RelativeDocumentMoniker": "models\\User.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\models\\User.cs",
+              "RelativeToolTip": "models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:11:34.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "inventorycontext.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\models\\inventorycontext.cs",
+              "RelativeDocumentMoniker": "models\\inventorycontext.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\models\\inventorycontext.cs",
+              "RelativeToolTip": "models\\inventorycontext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:09:48.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T10:08:11.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sd\\Desktop\\task\\inventory2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sd\\Desktop\\task\\inventory2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T10:08:08.283Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
